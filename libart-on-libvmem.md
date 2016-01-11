@@ -1,3 +1,10 @@
+# port of libart to libvmem
+
+`src/examples/libvmem/libart` contains the source code of the port of libart to libvmem. The make process creates 2 different pieces
+
+1. `libart.so`  the shared object which contains the ported libart functions
+2. `arttree`    a test program to create, dump and interactively analyze art trees
+
 ## The arttree test program
 
 The arttree test program for the libvmem port combines commandline and interactive modes. The command line mode allows for the creation and setup on an art tree. With libvmem, this is of limited use only because of the volatile character of the pmem accesses: when an art tree has been created via command line, then it disappears as soon as the program terminates.
